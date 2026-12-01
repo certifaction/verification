@@ -16,9 +16,9 @@
     },
     "dependencies": {
         "@certifaction/verification-core": "workspace:*",
-        "@certifaction/vue-pdf-viewer": "^7.5.0",
+        "@certifaction/vue-pdf-viewer": "^7.5.1",
         "@mdi/js": "^7.4.47",
-        "axios": "^1.21.0",
+        "axios": "^1.21.1",
         "floating-vue": "^5.4.0"
     },
     "peerDependencies": {
@@ -28,8 +28,8 @@
     "devDependencies": {
         "@types/jsdom": "^30.0.0",
         "happy-dom": "^21.0.4",
-        "vite": "^8.3.5",
-        "vue": "^3.5.44",
+        "vite": "^8.4.0",
+        "vue": "^3.5.46",
         "vue-tsc": "^3.3.14"
     }
 }
